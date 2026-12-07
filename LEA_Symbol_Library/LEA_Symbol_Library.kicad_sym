@@ -108968,7 +108968,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LEA_FootprintLibrary:SW_GaN_FCQFN3x5_EPC2304"
+		(property "Footprint" "LEA_FootprintLibrary:SW_GaN_QFN3x5_EPC_150V-200V_133A"
 			(at 9.398 -3.6576 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109579,7 +109579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LEA_FootprintLibrary:SW_GaN_QFN3x5_EPC2305"
+		(property "Footprint" "LEA_FootprintLibrary:SW_GaN_QFN3x5_EPC_150V-200V_133A"
 			(at 9.398 -3.6576 0)
 			(show_name no)
 			(do_not_autoplace no)
