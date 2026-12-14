@@ -63559,14 +63559,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Driver_onsemi_NCP4306ABHZZZAMNTWG"
+	(symbol "Driver_sync_onsemi_NCP4306ABHZZZAMNTWG"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "IC?"
-			(at 5.08 6.604 0)
+			(at -15.24 12.954 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -63577,7 +63577,7 @@
 			)
 		)
 		(property "Value" "NCP4306ABHZZZAMNTWG"
-			(at 5.08 4.572 0)
+			(at -15.24 10.922 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -63657,10 +63657,10 @@
 				)
 			)
 		)
-		(symbol "Driver_onsemi_NCP4306ABHZZZAMNTWG_1_1"
+		(symbol "Driver_sync_onsemi_NCP4306ABHZZZAMNTWG_1_1"
 			(rectangle
-				(start 5.08 2.54)
-				(end 35.56 -15.24)
+				(start -15.24 8.89)
+				(end 15.24 -8.89)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -63669,8 +63669,8 @@
 					(type background)
 				)
 			)
-			(pin passive line
-				(at 0 0 0)
+			(pin power_in line
+				(at -20.32 6.35 0)
 				(length 5.08)
 				(name "VCC"
 					(effects
@@ -63688,7 +63688,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -2.54 0)
+				(at -20.32 3.81 0)
 				(length 5.08)
 				(name "MIN_TOFF"
 					(effects
@@ -63706,7 +63706,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -5.08 0)
+				(at -20.32 1.27 0)
 				(length 5.08)
 				(name "MIN_TON"
 					(effects
@@ -63724,7 +63724,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 -7.62 0)
+				(at -20.32 -1.27 0)
 				(length 5.08)
 				(name "LLD"
 					(effects
@@ -63742,7 +63742,7 @@
 				)
 			)
 			(pin passive line
-				(at 40.64 -7.62 180)
+				(at 20.32 -1.27 180)
 				(length 5.08)
 				(name "TRIG_/_DIS"
 					(effects
@@ -63760,7 +63760,7 @@
 				)
 			)
 			(pin passive line
-				(at 40.64 -5.08 180)
+				(at 20.32 1.27 180)
 				(length 5.08)
 				(name "CS"
 					(effects
@@ -63777,8 +63777,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 40.64 -2.54 180)
+			(pin power_out line
+				(at 20.32 3.81 180)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -63796,7 +63796,7 @@
 				)
 			)
 			(pin passive line
-				(at 40.64 0 180)
+				(at 20.32 6.35 180)
 				(length 5.08)
 				(name "DRV"
 					(effects
@@ -63814,7 +63814,7 @@
 				)
 			)
 			(pin passive line
-				(at 20.32 -20.32 90)
+				(at 0 -13.97 90)
 				(length 5.08)
 				(name "EP"
 					(effects
